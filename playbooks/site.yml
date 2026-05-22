@@ -1,0 +1,22 @@
+- hosts: all
+  become: true
+  roles:
+    - common
+    - docker
+
+- hosts: web
+  become: true
+  roles:
+    - nginx
+    - monitoring
+
+- hosts: db
+  become: true
+  roles:
+    - postgresql
+    - redis
+
+- hosts: kubernetes
+  become: true
+  roles:
+    - kubernetes

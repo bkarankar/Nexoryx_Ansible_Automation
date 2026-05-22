@@ -1,0 +1,15 @@
+- name: Install Kubernetes dependencies
+  apt:
+    name:
+      - apt-transport-https
+      - ca-certificates
+      - curl
+    state: present
+
+- name: Disable swap
+  command: swapoff -a
+
+- name: Enable kernel modules
+  modprobe:
+    name: br_netfilter
+    state: present

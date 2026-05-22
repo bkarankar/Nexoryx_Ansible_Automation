@@ -1,0 +1,13 @@
+docker_users:
+  - ubuntu
+
+nginx_domain: example.com
+
+grafana_admin_password: CHANGE_ME
+
+postgresql_databases:
+  - name: appdb
+
+postgresql_users:
+  - name: appuser
+    password: CHANGE_ME

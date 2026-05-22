@@ -1,0 +1,10 @@
+- name: Install Redis
+  apt:
+    name: redis-server
+    state: present
+
+- name: Enable Redis
+  service:
+    name: redis-server
+    enabled: yes
+    state: started

@@ -1,0 +1,12 @@
+- name: Install PostgreSQL
+  apt:
+    name:
+      - postgresql
+      - postgresql-contrib
+    state: present
+
+- name: Enable PostgreSQL
+  service:
+    name: postgresql
+    enabled: yes
+    state: started

@@ -1,7 +1,3 @@
-# Architecture
+# Nexoryx_Ansible_Automation Architecture
 
-Ansible Controller
-    |
-    +--- Web Servers
-    +--- Database Servers
-    +--- Kubernetes Nodes
+Production-grade infrastructure automation.
